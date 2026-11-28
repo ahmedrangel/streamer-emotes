@@ -1,6 +1,18 @@
 # Changelog
 
 
+## v0.1.5
+
+[compare changes](https://github.com/ahmedrangel/streamer-emotes/compare/v0.1.4...v0.1.5)
+
+### 🩹 Fixes
+
+- Resolve Twitch ID before fetching emotes ([da81749](https://github.com/ahmedrangel/streamer-emotes/commit/da81749))
+
+### ❤️ Contributors
+
+- Ahmed Rangel ([@ahmedrangel](https://github.com/ahmedrangel))
+
 ## v0.1.4
 
 [compare changes](https://github.com/ahmedrangel/streamer-emotes/compare/v0.1.3...v0.1.4)
