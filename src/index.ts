@@ -34,6 +34,8 @@ const getStreamerEmotes = async (channelLogin: string, options: {
     twitch?: StreamerEmotesProviderResponse<"twitch">;
   } = {};
 
+  await getTwitchIdByLogin(channelLogin);
+
   let bttvPromise, ffzPromise, sevenTvPromise, twitchPromise;
 
   if (bttv) {
@@ -55,8 +57,6 @@ const getStreamerEmotes = async (channelLogin: string, options: {
     const globals = typeof twitch === "boolean" ? true : twitch?.globals ?? true;
     twitchPromise = getTwitchEmotes(channelLogin, { globals }).catch(() => null);
   }
-
-  await getTwitchIdByLogin(channelLogin);
 
   const [bttvEmotes, ffzEmotes, sevenTvEmotes, twitchEmotes] = await Promise.all([bttvPromise, ffzPromise, sevenTvPromise, twitchPromise]);
 
